@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "country": "TR",
+    "protocol": "vless",
+    "uri": "vless://b847d094-bf40-4a1f-8f4f-fa62e11b0dff@dasd930.yarkiye-okna-defiz.pro:10492?encryption=none&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=tlIYt2dRs0sqU8AedGUiC3Q53BIlrjO6mfkxeNhRqVk&sid=8235ba5709d2d4c6&type=tcp&headerType=none#%F0%9F%87%B7%F0%9F%87%BA%20%D0%91%D0%B5%D0%BB%D1%8B%D0%B5%20%D1%81%D0%BF%D0%B8%D1%81%D0%B8%D0%BA%D0%B8%20%7C%20%F0%9F%87%B5%F0%9F%87%B1%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0"
+  }
+]
+
